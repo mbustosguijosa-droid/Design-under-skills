@@ -1,0 +1,7 @@
+{
+  "name": "detalles-de-oficio",
+  "version": "1.0.0",
+  "description": "20 detalles de transiciones y UI/UX que hacen que una interfaz se sienta cuidada: cuándo usar cada uno, cómo hacerlo y cuándo no.",
+  "license": "MIT",
+  "keywords": ["ui", "ux", "transitions", "micro-interactions", "design"]
+}

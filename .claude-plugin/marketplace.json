@@ -1,0 +1,7 @@
+{
+  "name": "detalles-de-oficio",
+  "owner": { "name": "detalles-de-oficio" },
+  "plugins": [
+    { "name": "detalles-de-oficio", "source": "./", "description": "20 detalles de transiciones y UI/UX, con receta, límites y código de ejemplo." }
+  ]
+}
